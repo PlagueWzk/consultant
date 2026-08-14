@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: consultant
+  data:
+    redis:
+      host: localhost
+      port: 6379
+langchain4j:
+  open-ai:
+    chat-model:
+      base-url: https://api.deepseek.com
+      api-key: ${API_KEY}
+      model-name: deepseek-v4-pro
+      log-requests: true
+      log-responses: true
+    streaming-chat-model:
+      base-url: https://api.deepseek.com
+      api-key: ${API_KEY}
+      model-name: deepseek-v4-pro
+      log-requests: true
+      log-responses: true
+    embedding-model:
+      base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+      api-key: ${EMBEDDING_MODEL_KEY}
+      model-name: qwen3.7-text-embedding
+      max-segments-per-batch: 20
+      log-requests: true
+      log-responses: true
+logging:
+  level:
+    dev.langchain4j: debug

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>顾问 · Consultant</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='6' fill='%23DFA456'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wordmark">顾问<span>CONSULTANT</span></div>
+    <div class="topbar-right">
+      <button class="new-session" id="newSession" type="button" title="开启新会话">
+        <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true">
+          <path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span>新会话</span>
+      </button>
+      <div class="status" id="status" data-state="online" aria-live="polite">
+        <i class="dot" aria-hidden="true"></i>
+        <span class="label">在线</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+    <section class="empty" id="empty">
+      <h1 class="brand">顾问</h1>
+      <p class="tagline">深夜书房，一位随叫随到的顾问。</p>
+      <p class="chips-label">可以这样开始</p>
+      <div class="chips">
+        <button class="chip" data-q="如何开始学习编程？">如何开始学习编程？</button>
+        <button class="chip" data-q="帮我梳理一个职业选择">帮我梳理一个职业选择</button>
+        <button class="chip" data-q="写一份周报提纲">写一份周报提纲</button>
+      </div>
+    </section>
+    <div class="thread" id="thread"></div>
+  </main>
+
+  <footer class="composer">
+    <div class="composer-inner">
+      <textarea id="input" rows="1" placeholder="写下你的问题，顾问在这里" aria-label="提问输入框"></textarea>
+      <button id="send" class="send">发送</button>
+    </div>
+    <p class="hint">Enter 发送 · Shift+Enter 换行</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
