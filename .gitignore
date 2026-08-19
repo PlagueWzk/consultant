@@ -33,3 +33,5 @@ build/
 
 ### Project ###
 /.env
+/src/test/java/io/github/plaguewzk/consultant/local/
+/src/main/resources/content/
