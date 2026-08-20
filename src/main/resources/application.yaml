@@ -5,6 +5,14 @@ spring:
     redis:
       host: localhost
       port: 6379
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/volunteer?serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
 langchain4j:
   open-ai:
     chat-model:
@@ -26,6 +34,10 @@ langchain4j:
       max-segments-per-batch: 20
       log-requests: true
       log-responses: true
+  community:
+    redis:
+      host: localhost
+      port: 6379
 logging:
   level:
     dev.langchain4j: debug

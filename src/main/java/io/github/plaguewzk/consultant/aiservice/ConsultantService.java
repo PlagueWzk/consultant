@@ -1,6 +1,7 @@
 package io.github.plaguewzk.consultant.aiservice;
 
 import dev.langchain4j.service.spring.AiService;
+import dev.langchain4j.service.spring.AiServiceWiringMode;
 
 /**
  * Created on 2026/8/11 13:47
@@ -10,7 +11,7 @@ import dev.langchain4j.service.spring.AiService;
 
 //@AiService(
 //        wiringMode = AiServiceWiringMode.EXPLICIT,
-//        chatModel = "openAiChatModel"
+//        chatModel = "openAiChatModel",
 //)
 @AiService
 public interface ConsultantService {
